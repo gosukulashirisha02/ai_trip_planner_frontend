@@ -3,7 +3,7 @@ import requests
 
 
 
-S_URL="http://127.0.0.1:8000"
+S_URL=st.secrets["S_URL"].rstrip("/")
 
 w_tab,web_tab,b_tab=st.tabs([
     "weather_tool","web_search_tool","Budget_Calculator_tool "
